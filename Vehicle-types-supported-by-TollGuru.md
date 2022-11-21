@@ -91,7 +91,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     </details>
 
 > Country covered:
->> Puerto Rico, United States of America, Belize, Costa Rica, Cuba, El Salvador, Guatemala, Honduras, Nicaragua, Panama, Bahamas, Dominican Republic, Jamaica
+>> Bahamas, Belize, Canada, Costa Rica, Cuba, Dominican Republic, El Salvador, Guatemala, Honduras, Jamaica, Mexico, Nicaragua, Panama, Puerto Rico, United States of America
 </details>
 
 <!------------------------------------------------------------------------------>

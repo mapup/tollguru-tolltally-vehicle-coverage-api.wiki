@@ -255,6 +255,8 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|
     |<img src="https://cdn.tollguru.com/github/Asia/2AxlesAuto.png" width=150 height="auto">|2AxlesAuto|Car, Jeep, Van, SUV|
+    |<img src="https://cdn.tollguru.com/github/Asia/3AxlesAuto.png" width=150 height="auto">|3AxlesAuto|Car, SUV towing 1-axle trailer|
+    |<img src="https://cdn.tollguru.com/github/Asia/4AxlesAuto.png" width=150 height="auto">|4AxlesAuto|Car, SUV towing 2-axle trailer|
     </details>
 
 2.  <details>
@@ -282,7 +284,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/Asia/3Axles.png" width=150 height="auto">|3AxlesTruck|Truck - 3 Axles <br> For India: Truck with 3-Axle whose gross weight >16,200kgs & <=25,000kgs|
     |<img src="https://cdn.tollguru.com/github/Asia/4Axles.png" width=150 height="auto">|4AxlesTruck|Truck - 4 Axles <br> For India: Truck with 4-Axle whose gross weight >25,000kgs & <=36,600kgs|
     |<img src="https://cdn.tollguru.com/github/Asia/5Axles.png" width=150 height="auto">|5AxlesTruck|Truck - 5 Axles <br> For India: Truck with 5-Axle whose gross weight >36,600kgs & <=45,400kgs|
-    |<img src="https://cdn.tollguru.com/github/Asia/6Axles.png" width=150 height="auto">|6AxlesTruck|Truck - 6 Axles <br> for India: Truck with 6-Axle whose gross weight >45,400kgs & <=54,200kgs|
+    |<img src="https://cdn.tollguru.com/github/Asia/6Axles.png" width=150 height="auto">|6AxlesTruck|Truck - 6 Axles <br> For India: Truck with 6-Axle whose gross weight >45,400kgs & <=54,200kgs|
     |<img src="https://cdn.tollguru.com/github/Asia/7Axles.png" width=150 height="auto">|7AxlesTruck|Truck - 7 Axles <br> For India: Truck with 7-Axle whose gross weight >54,200kgs|
     </details>
 

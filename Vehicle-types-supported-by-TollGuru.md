@@ -35,6 +35,19 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     </details>
 
 3. <details>
+    <summary>Rideshare, Taxi, Carpool</summary>
+    
+    |    Icon       | vehicleType    | Description |
+    |---------------|----------------|-------------|
+    |<img src="https://cdn.tollguru.com/github/North_America/2AxlesTNC.png" width=150 height="auto" >|2AxlesTNC|Rideshare - Car, SUV or Pickup truck|
+    |<img src="https://cdn.tollguru.com/github/North_America/2AxlesTNCPool.png" width=150 height="auto">|2AxlesTNCPool|Rideshare Pool - Car, SUV or Pickup truck|
+    |<img src="https://cdn.tollguru.com/github/North_America/2AxlesTaxi.png" width=150 height="auto" >|2AxlesTaxi|Taxi - Car, SUV or Pickup truck|
+    |<img src="https://cdn.tollguru.com/github/North_America/2AxlesTaxiPool.png" width=150 height="auto" >|2AxlesTaxiPool|Taxi Pool - Car, SUV or Pickup truck|
+    |<img src="https://cdn.tollguru.com/github/North_America/Carpool2.png" width=150 height="auto">|Carpool2|Carpool (2 occupants)|
+    |<img src="https://cdn.tollguru.com/github/North_America/Carpool3.png" width=150 height="auto">|Carpool3|Carpool (3+ occupants)|
+    </details>
+
+4. <details>
     <summary>Truck</summary>
     
     |    Icon       | vehicleType    | Description |
@@ -49,7 +62,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/North_America/9AxlesTruck.png" width=150 height="auto">|9AxlesTruck|Truck - 9 Axles|
     </details>
 
-4. <details>
+5. <details>
     <summary>Bus</summary>
     
     |    Icon       | vehicleType    | Description |
@@ -58,7 +71,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/North_America/3AxlesBus.png" width=150 height="auto">|3AxlesBus|Bus - 3 Axles|
     </details>
 
-5. <details>
+6. <details>
     <summary>Motorcycle</summary>
     
     |    Icon       | vehicleType    | Description |
@@ -67,7 +80,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/North_America/3AxlesMotorcycle.png" width=150 height="auto">|3AxlesMotorcycle|Motorcycle towing trailer|
     </details>
 
-6. <details>
+7. <details>
     <summary>Recreational Vehicle</summary>
     
     |    Icon       | vehicleType    | Description |
@@ -77,21 +90,8 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/North_America/4AxlesRv.png" width=150 height="auto">|4AxlesRv|RV towing 2-axle trailer|
     </details>
 
-7. <details>
-    <summary>Rideshare, Taxi, Carpool</summary>
-    
-    |    Icon       | vehicleType    | Description |
-    |---------------|----------------|-------------|
-    |<img src="https://cdn.tollguru.com/github/North_America/2AxlesTNC.png" width=150 height="auto" >|2AxlesTNC|Rideshare - Car, SUV or Pickup truck|
-    |<img src="https://cdn.tollguru.com/github/North_America/2AxlesTNCPool.png" width=150 height="auto">|2AxlesTNCPool|Rideshare Pool - Car, SUV or Pickup truck|
-    |<img src="https://cdn.tollguru.com/github/North_America/2AxlesTaxi.png" width=150 height="auto" >|2AxlesTaxi|Taxi - Car, SUV or Pickup truck|
-    |<img src="https://cdn.tollguru.com/github/North_America/2AxlesTaxiPool.png" width=150 height="auto" >|2AxlesTaxiPool|Taxi Pool - Car, SUV or Pickup truck|
-    |<img src="https://cdn.tollguru.com/github/North_America/Carpool2.png" width=150 height="auto">|Carpool2|Carpool (2 occupants)|
-    |<img src="https://cdn.tollguru.com/github/North_America/Carpool3.png" width=150 height="auto">|Carpool3|Carpool (3+ occupants)|
-    </details>
-
 > Country covered:
->> Bahamas, Belize, Canada, Costa Rica, Cuba, Dominican Republic, El Salvador, Guatemala, Honduras, Jamaica, Mexico, Nicaragua, Panama, Puerto Rico, United States of America
+>> Bahamas, Belize, Canada, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Jamaica, Mexico, Panama, Puerto Rico, United States of America
 </details>
 
 <!------------------------------------------------------------------------------>
@@ -160,7 +160,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/Europe/2AxlesMotorcycle.png" width=150 height="auto">|2AxlesMotorcycle|Motorcycle, Motorcycle with sidecar|
     </details>
 > Country covered:
->> Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, Russia, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, Ukraine, United Kingdom
+>> Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Moldova, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, United Kingdom
 
 </details>
 
@@ -325,7 +325,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     </details>
 
 > Country covered:
->> Bangladesh, India, Indonesia, Laos, Malaysia, Myanmar, Philipines, Singapore, Taiwan, Thailand, Vietnam
+>> Brunei, India, Indonesia, Malaysia, Philippines, Singapore, Taiwan, Thailand, Vietnam
 </details>
 
 
@@ -387,5 +387,5 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     </details>
 
 > Country covered:
->> Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Falkland Islands, French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela
+>> Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Guyana, Paraguay, Peru, Uruguay, Venezuela
 </details>

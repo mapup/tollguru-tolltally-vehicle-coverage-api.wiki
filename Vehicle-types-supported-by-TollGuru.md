@@ -116,7 +116,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|
-    |<img src="https://cdn.tollguru.com/github/Europe/2AxlesLGV.png" width=150 height="auto">|2AxlesLGV|Light goods vehicles 2-Axles|
+    |<img src="https://cdn.tollguru.com/github/Europe/2AxlesLCV.png" width=150 height="auto">|2AxlesLCV |Light goods vehicles 2-Axles|
     </details>
 
 3. <details>
@@ -124,7 +124,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|
-    |<img src="https://cdn.tollguru.com/github/Europe/2AxlesHGV.png" width=150 height="auto">|2AxlesHGV|Heavy goods vehicles 2-Axles|
+    |<img src="https://cdn.tollguru.com/github/Europe/2AxlesTruck.png" width=150 height="auto">|2AxlesTruck |Heavy goods vehicles 2-Axles|
     |<img src="https://cdn.tollguru.com/github/Europe/3AxlesTruck.png" width=150 height="auto">|3AxlesTruck|Truck - 3 Axles|
     |<img src="https://cdn.tollguru.com/github/Europe/4AxlesTruck.png" width=150 height="auto">|4AxlesTruck|Truck - 4 Axles|
     |<img src="https://cdn.tollguru.com/github/Europe/5AxlesTruck.png" width=150 height="auto">|5AxlesTruck|Truck - 5 Axles|
@@ -203,7 +203,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|
-    |<img src="https://cdn.tollguru.com/github/Australia/2AxlesHCV.png" width=150 height="auto">|2AxlesHCV|Truck 2-Axles, Rigid|
+    |<img src="https://cdn.tollguru.com/github/Australia/2AxlesTruck.png" width=150 height="auto">|2AxlesTruck |Truck 2-Axles, Rigid|
     |<img src="https://cdn.tollguru.com/github/Australia/3AxlesTruck.png" width=150 height="auto">|3AxlesTruck|Truck 3-Axles, Rigid, Articulated|
     |<img src="https://cdn.tollguru.com/github/Australia/4AxlesTruck.png" width=150 height="auto">|4AxlesTruck|Truck 4-Axles, Rigid, Articulated|
     |<img src="https://cdn.tollguru.com/github/Australia/5AxlesTruck.png" width=150 height="auto">|5AxlesTruck|Truck 5-Axles, Articulated|

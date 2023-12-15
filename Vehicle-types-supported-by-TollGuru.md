@@ -324,17 +324,108 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/Asia/2AxlesMotorcycle.png" width=150 height="auto">|2AxlesMotorcycle|Motorcycle|
     </details>
 
- <details>
+<details>
   <summary>FASTag-TollGuru-Vehicle-Class for India</summary>
-
-  |   Vehicle Class Description  | FASTag Vehicle Class |    GVWR (kg)     | Axle count | TollGuru Vehicle Class |
-  |------------------------------|----------------------|------------------|------------|------------------------|
-  | Car / Jeep / Van             | Class 4              | <= 7500          | NA         | 2AxlesAuto             |
-  | Tata Ace or similar mini LCV | ^                   |^                 | NA         |^                      |
-  | LCV 2-Axle                   | Class 5              | >7,500 & <= 12,000 | NA         | 2AxlesLCV             |
-  | Mini Bus                     | ^                    |^                | NA         |^                     |
-
+   <table class="waffle" cellspacing="0" cellpadding="0">
+    <thead>
+      <tr style="height: 20px">
+        <td class="s0" dir="ltr">Vehicle Class Description</td>
+        <td class="s0" dir="ltr">FASTag Vehicle Class</td>
+        <td class="s0" dir="ltr">GVWR (kg)</td>
+        <td class="s0" dir="ltr">Axle count</td>
+        <td class="s0" dir="ltr">TollGuru Vehicle Class</td>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Car / Jeep / Van</td>
+        <td class="s1" dir="ltr" rowspan="2">Class 4</td>
+        <td class="s1" dir="ltr" rowspan="2">&lt;= 7500</td>
+        <td class="s1" dir="ltr">NA</td>
+        <td class="s2" rowspan="2">2AxlesAuto</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Tata Ace or similar mini LCV</td>
+        <td class="s1" dir="ltr">NA</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">LCV 2-Axle</td>
+        <td class="s1" dir="ltr" rowspan="2">Class 5</td>
+        <td class="s1" dir="ltr" rowspan="2">&gt;7,500 &amp; &lt;= 12,000</td>
+        <td class="s1" dir="ltr">NA</td>
+        <td class="s2" rowspan="2">2AxlesLCV</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Mini Bus</td>
+        <td class="s1" dir="ltr">2-Axle</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Bus 2-Axle</td>
+        <td class="s1" dir="ltr" rowspan="2">Class 7</td>
+        <td class="s1" dir="ltr" rowspan="2">&gt; 12,000 &amp; &lt;= 16,200</td>
+        <td class="s1" dir="ltr" rowspan="2">2-Axle</td>
+        <td class="s2">2AxlesBus</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Truck 2-Axle</td>
+        <td class="s2">2AxlesTruck</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">LCV 3-axle</td>
+        <td class="s1" dir="ltr" rowspan="4">Class 6</td>
+        <td class="s1" dir="ltr" rowspan="4">&gt; 16,200 &amp; &lt;= 25,000</td>
+        <td class="s1" dir="ltr" rowspan="4">3-Axle</td>
+        <td class="s2" rowspan="4">3AxlesTruck</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Bus 3-axle</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Truck 3 – axle (Rigid)</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Truck 3 - axle (Semi-Articulated)</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Truck 4 - axle</td>
+        <td class="s1" dir="ltr" rowspan="3">Class 12</td>
+        <td class="s1" dir="ltr">&gt; 25,000 &amp; &lt;= 36,600</td>
+        <td class="s1" dir="ltr">4 Axle</td>
+        <td class="s2">4AxlesTruck</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Truck 5 - axle</td>
+        <td class="s1" dir="ltr">&gt; 36,600 &amp; &lt;= 45,400</td>
+        <td class="s1" dir="ltr">5 Axle</td>
+        <td class="s2">5AxlesTruck</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Truck 6 - axle</td>
+        <td class="s1" dir="ltr">&gt; 45,400 &amp; &lt;= 54,200</td>
+        <td class="s1" dir="ltr">6 Axle</td>
+        <td class="s2">6AxlesTruck</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Truck Multi axle (7 and above)</td>
+        <td class="s1" dir="ltr" rowspan="3">Class 15</td>
+        <td class="s1" dir="ltr">&gt;54,200</td>
+        <td class="s1" dir="ltr">7 Axle +</td>
+        <td class="s2">7AxlesTruck</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Earth Moving Machinery</td>
+        <td class="s1" dir="ltr" rowspan="2">NA</td>
+        <td class="s1" dir="ltr" rowspan="2">NA</td>
+        <td class="s2" rowspan="2">2AxlesHCMEME</td>
+      </tr>
+      <tr style="height: 20px">
+        <td class="s1" dir="ltr">Heavy Construction machinery</td>
+      </tr>
+    </tbody>
+  </table>
  </details>
+
+
 
 > Country covered:
 >> Brunei, India, Indonesia, Malaysia, Philippines, Singapore, Taiwan, Thailand, Vietnam

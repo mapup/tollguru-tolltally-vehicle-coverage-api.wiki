@@ -124,7 +124,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|
-    |<img src="https://cdn.tollguru.com/github/Europe/2AxlesTruck.png" width=150 height="auto">|2AxlesTruck |Heavy goods vehicles 2-Axles|
+    |<img src="https://cdn.tollguru.com/github/Europe/2AxlesTruck.png" width=150 height="auto">|2AxlesTruck|Truck - 2 Axles|
     |<img src="https://cdn.tollguru.com/github/Europe/3AxlesTruck.png" width=150 height="auto">|3AxlesTruck|Truck - 3 Axles|
     |<img src="https://cdn.tollguru.com/github/Europe/4AxlesTruck.png" width=150 height="auto">|4AxlesTruck|Truck - 4 Axles|
     |<img src="https://cdn.tollguru.com/github/Europe/5AxlesTruck.png" width=150 height="auto">|5AxlesTruck|Truck - 5 Axles|
@@ -225,7 +225,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|
     |<img src="https://cdn.tollguru.com/github/Australia/RVCatA.png" width=150 height="auto">|RVCatA|RV (length < 12.5 meter & height < 2 meter)|
-    |<img src="https://cdn.tollguru.com/github/Australia/RVCatB.png" width=150 height="auto">|RVCatB|RV (length > 12.5 meter or height > 2 meter)|
+    |<img src="https://cdn.tollguru.com/github/Australia/RVCatB.png" width=150 height="auto">|RVCatB|RV with Trailer (length > 12.5 meter or height > 2 meter)|
     </details>
 
 7. <details>
@@ -255,8 +255,8 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|
     |<img src="https://cdn.tollguru.com/github/Asia/2AxlesAuto.png" width=150 height="auto">|2AxlesAuto|Car, Jeep, Van, SUV|
-    |<img src="https://cdn.tollguru.com/github/Asia/3AxlesAuto.png" width=150 height="auto">|3AxlesAuto|Car, SUV towing 1-axle trailer|
-    |<img src="https://cdn.tollguru.com/github/Asia/4AxlesAuto.png" width=150 height="auto">|4AxlesAuto|Car, SUV towing 2-axle trailer|
+    |<img src="https://cdn.tollguru.com/github/Asia/3AxlesAuto.png" width=150 height="auto">|3AxlesAuto|Car,Jeep, Pickup, Car with 1 axle trailer|
+    |<img src="https://cdn.tollguru.com/github/Asia/4AxlesAuto.png" width=150 height="auto">|4AxlesAuto|Car,Jeep, Pickup, Car with 2 axle trailer|
     </details>
 
 2.  <details>
@@ -264,7 +264,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|
-    |<img src="https://cdn.tollguru.com/github/Asia/2AxleTaxi.png" width=150 height="auto">|2AxlesTaxi|Taxi|
+    |<img src="https://cdn.tollguru.com/github/Asia/2AxleTaxi.png" width=150 height="auto">|2AxlesTaxi|Taxi 2 Axles|
     </details>
 
 3. <details>
@@ -321,7 +321,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|
-    |<img src="https://cdn.tollguru.com/github/Asia/2AxlesMotorcycle.png" width=150 height="auto">|2AxlesMotorcycle|Bike|
+    |<img src="https://cdn.tollguru.com/github/Asia/2AxlesMotorcycle.png" width=150 height="auto">|2AxlesMotorcycle|Motorcycle|
     </details>
 
 > Country covered:
@@ -384,6 +384,14 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|
     |<img src="https://cdn.tollguru.com/github/Latin_America/2AxlesMotorcycle.png" width=150 height="auto">|2AxlesMotorcycle|Motorcycle|
+    </details>
+
+6. <details>
+    <summary>Taxi</summary>
+    
+    |    Icon       | vehicleType    | Description |
+    |---------------|----------------|-------------|
+    |<img src="https://cdn.tollguru.com/github/Asia/2AxleTaxi.png" width=150 height="auto">|2AxlesTaxi|Taxi - Car, SUV or Pickup truck|
     </details>
 
 > Country covered:

@@ -324,15 +324,17 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/Asia/2AxlesMotorcycle.png" width=150 height="auto">|2AxlesMotorcycle|Motorcycle|
     </details>
 
-<details>
- <summary>FASTag-TollGuru-Vehicle-Class for India</summary>
- |   Vehicle Class Description  | FASTag Vehicle Class |    GVWR (kg)     | Axle count | TollGuru Vehicle Class |
- | Car / Jeep / Van             | Class 4              | <= 7500          | NA         | 2AxlesAuto             |
- | Tata Ace or similar mini LCV |^                     |^                 | NA         | ^                      |
- | LCV 2-Axle                   | Class 5              | >7,500 & <= 12,000 | NA         | 2AxlesLCV             |
- | Mini Bus                     |^                     |^                | NA         | ^                      |
+ <details>
+  <summary>FASTag-TollGuru-Vehicle-Class for India</summary>
 
-</details>
+  |   Vehicle Class Description  | FASTag Vehicle Class |    GVWR (kg)     | Axle count | TollGuru Vehicle Class |
+  |------------------------------|----------------------|------------------|------------|------------------------|
+  | Car / Jeep / Van             | Class 4              | <= 7500          | NA         | 2AxlesAuto             |
+  | Tata Ace or similar mini LCV | ^                   |^                 | NA         |^                      |
+  | LCV 2-Axle                   | Class 5              | >7,500 & <= 12,000 | NA         | 2AxlesLCV             |
+  | Mini Bus                     | ^                    |^                | NA         |^                     |
+
+ </details>
 
 > Country covered:
 >> Brunei, India, Indonesia, Malaysia, Philippines, Singapore, Taiwan, Thailand, Vietnam

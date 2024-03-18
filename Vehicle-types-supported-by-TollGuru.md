@@ -112,6 +112,17 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     </details>
 
 2. <details>
+    <summary>EV</summary>
+
+    |    Icon       | vehicleType    | Description |
+    |---------------|----------------|-------------|
+    |<img src="https://cdn.tollguru.com/github/North_America/2AxlesEV.png" width=150 height="auto">|2AxlesEV|EV|
+    |<img src="https://cdn.tollguru.com/github/North_America/3AxlesEV.png" width=150 height="auto">|3AxlesEV|EV towing 1-axle trailer|
+    |<img src="https://cdn.tollguru.com/github/North_America/4AxlesEV.png" width=150 height="auto">|4AxlesEV|EV towing 2-axle trailer|
+
+    </details>
+
+3. <details>
     <summary>Light goods vehicles</summary>
     
     |    Icon       | vehicleType    | Description |
@@ -119,7 +130,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/Europe/2AxlesLCV.png" width=150 height="auto">|2AxlesLCV |Light goods vehicles 2-Axles|
     </details>
 
-3. <details>
+4. <details>
     <summary>Truck</summary>
     
     |    Icon       | vehicleType    | Description |
@@ -132,7 +143,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/Europe/7AxlesTruck.png" width=150 height="auto">|7AxlesTruck|Truck - 7 Axles|
     </details>
 
-4. <details>
+5. <details>
     <summary>Bus</summary>
     
     |    Icon       | vehicleType    | Description |
@@ -142,7 +153,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/Europe/4AxlesBus.png" width=150 height="auto">|4AxlesBus|Bus - 4 Axles|
     </details>
 
-5. <details>
+6. <details>
     <summary>Motorhome</summary>
     
     |    Icon       | vehicleType    | Description |
@@ -152,7 +163,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     |<img src="https://cdn.tollguru.com/github/Europe/4AxlesRv.png" width=150 height="auto">|4AxlesRv|Motorhome towing 2-axle trailer|
     </details>
 
-6. <details>
+7. <details>
     <summary>Motorcycle</summary>
     
     |    Icon       | vehicleType    | Description |

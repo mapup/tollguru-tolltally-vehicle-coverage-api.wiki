@@ -320,7 +320,7 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     </details>
 
 7. <details>
-    <summary>Heavy Construction Machinery and Earth Moving Equipment</summary>
+    <summary>Heavy Construction Machinery and Earth Moving Equipments</summary>
     
     |    Icon       | vehicleType    | Description |
     |---------------|----------------|-------------|

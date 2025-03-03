@@ -415,10 +415,6 @@ Any of the following can be given as value to **vehicleType** argument. By defau
         <td class="s1" dir="ltr">7 Axle +</td>
         <td class="s2">7AxlesTruck</td>
       </tr>
-      <tr style="height: 20px">
-        <td class="s1" dir="ltr" rowspan="2">NA</td>
-        <td class="s1" dir="ltr" rowspan="2">NA</td>
-      </tr>
     </tbody>
   </table>
  </details>

@@ -320,14 +320,6 @@ Any of the following can be given as value to **vehicleType** argument. By defau
     </details>
 
 7. <details>
-    <summary>Heavy Construction Machinery and Earth Moving Equipments</summary>
-    
-    |    Icon       | vehicleType    | Description |
-    |---------------|----------------|-------------|
-    |<img src="https://cdn.tollguru.com/github/Asia/2AxlesHCMEME.png" width=150 height="auto">|2AxlesHCMEME|HCM, EME (applicable to India only)|
-    </details>
-
-8. <details>
     <summary>Bike</summary>
     
     |    Icon       | vehicleType    | Description |

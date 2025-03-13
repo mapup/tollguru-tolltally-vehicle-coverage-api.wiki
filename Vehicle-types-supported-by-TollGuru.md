@@ -425,6 +425,215 @@ Any of the following can be given as value to **vehicleType** argument. By defau
 >> Brunei, India, Indonesia, Malaysia, Philippines, Singapore, Taiwan, Thailand, Vietnam
 </details>
 
+<!------------------------------------------------------------------------------>
+<!----------------------------------Africa---------------------------------------->
+<!------------------------------------------------------------------------------->
+
+<details>
+  <summary><b>Africa</b></summary>
+  <ul style="list-style-type:none;">
+
+    <li>
+      <details>
+        <summary>Car, Jeep, Van, SUV</summary>
+        <table>
+          <tbody>
+            <tr>
+              <th>Icon</th>
+              <th>Vehicle Type</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Asia/2AxlesAuto.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">2AxlesAuto</td>
+              <td class="align-middle">Car, Jeep, Van, SUV</td>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Asia/3AxlesAuto.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">3AxlesAuto</td>
+              <td class="align-middle">Car, SUV towing 1-axle trailer</td>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Asia/4AxlesAuto.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">4AxlesAuto</td>
+              <td class="align-middle">Car, SUV towing 2-axle trailer</td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+    </li>
+
+    <li>
+      <details>
+        <summary>Taxi</summary>
+        <table>
+          <tbody>
+            <tr>
+              <th>Icon</th>
+              <th>Vehicle Type</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Asia/2AxleTaxi.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">2AxlesTaxi</td>
+              <td class="align-middle">Taxi</td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+    </li>
+
+    <li>
+      <details>
+        <summary>Pickup Truck, Light Commercial Vehicle</summary>
+        <table>
+          <tbody>
+            <tr>
+              <th>Icon</th>
+              <th>Vehicle Type</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Asia/2AxlesLCV.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">2AxlesLCV</td>
+              <td class="align-middle">Pickup truck, Light Commercial Vehicles</td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+    </li>
+
+    <li>
+      <details>
+        <summary>Truck</summary>
+        <table>
+          <tbody>
+            <tr>
+              <th>Icon</th>
+              <th>Vehicle Type</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Asia/2AxlesTruck.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">2AxlesTruck</td>
+              <td class="align-middle">Truck - 2 Axles</td>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Asia/3Axles.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">3AxlesTruck</td>
+              <td class="align-middle">Truck - 3 Axles</td>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Asia/4Axles.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">4AxlesTruck</td>
+              <td class="align-middle">Truck - 4 Axles</td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+    </li>
+
+    <li>
+      <details>
+        <summary>Bus</summary>
+        <table>
+          <tbody>
+            <tr>
+              <th>Icon</th>
+              <th>Vehicle Type</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Asia/2AxlesBus.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">2AxlesBus</td>
+              <td class="align-middle">Bus - 2 Axles</td>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Europe/3AxlesBus.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">3AxlesBus</td>
+              <td class="align-middle">Bus - 3 Axles</td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+    </li>
+
+    <li>
+      <details>
+        <summary>Recreational Vehicle</summary>
+        <table>
+          <tbody>
+            <tr>
+              <th>Icon</th>
+              <th>Vehicle Type</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Europe/2AxlesRv.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">2AxlesRv</td>
+              <td class="align-middle">Motorhome</td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+    </li>
+
+    <li>
+      <details>
+        <summary>Bike</summary>
+        <table>
+          <tbody>
+            <tr>
+              <th>Icon</th>
+              <th>Vehicle Type</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td class="align-middle">
+                <img class="max-w-[100px]" src="https://cdn.tollguru.com/github/Asia/2AxlesMotorcycle.png" width="150" height="auto">
+              </td>
+              <td class="align-middle">2AxlesMotorcycle</td>
+              <td class="align-middle">Bike</td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+    </li>
+
+  </ul>
+
+  <blockquote cite="https://github.com/mapup/tollguru_country_coverage/wiki/Countries-supported-by-TollGuru">
+    Country covered:
+    <blockquote>
+      South Africa, Morocco, Uganda, Nigeria, Kenya, Egypt, Tunisia, Côte d'Ivoire, Tanzania
+    </blockquote>
+  </blockquote>
+
+</details>
+
+
 
 <!------------------------------------------------------------------------------>
 <!-----------------------------Latin America------------------------------------>

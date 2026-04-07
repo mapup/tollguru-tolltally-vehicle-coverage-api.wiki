@@ -1,5 +1,3 @@
-Welcome to the tollguru_vehicle_coverage_toll_api wiki!
-
 # Welcome to the [tollguru-vehicle-coverage-toll-api](https://github.com/mapup/tollguru-vehicle-coverage-toll-api) wiki!
 </br>
 
